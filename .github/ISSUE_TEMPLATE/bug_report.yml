@@ -1,0 +1,28 @@
+name: Bug report
+description: Something is broken or the score looks wrong
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for taking the time to report this! Please never paste a real resume with personal details. Redact names, emails and phone numbers.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you expect, and what did you see instead?
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      description: A short, redacted snippet of the resume and job text that shows the problem helps a lot.
+      placeholder: |
+        1. Paste this job text: ...
+        2. Paste this resume text: ...
+        3. See "React" reported as missing
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and OS
+      placeholder: Chrome 131 on Windows 11

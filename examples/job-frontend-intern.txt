@@ -1,0 +1,22 @@
+Frontend Developer Intern - Lumen Labs
+
+About the role
+You will join our product team to build fast, accessible interfaces used by 200,000 students every week.
+
+What you'll do
+- Build reusable UI components in React and TypeScript
+- Turn Figma designs into responsive, accessible pages
+- Write unit tests and fix bugs reported by users
+- Work with designers and backend engineers on REST APIs
+
+Requirements
+- Currently pursuing a degree in Computer Science or a related field
+- Solid JavaScript, HTML and CSS fundamentals
+- Experience with React through coursework, internships or personal projects
+- Familiarity with Git and code review
+- Good communication and collaboration skills
+
+Nice to have
+- Next.js or Tailwind CSS
+- Experience with accessibility (WCAG)
+- A portfolio or GitHub with projects you have shipped

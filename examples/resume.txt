@@ -1,0 +1,32 @@
+Alex Rivera
+alex.rivera@example.com | +1 555 013 2290 | linkedin.com/in/alexrivera-dev | github.com/alexrivera-dev
+
+Education
+B.S. Computer Science, State University - Expected May 2027
+GPA 3.6/4.0. Coursework: Data Structures, Algorithms, Databases, Human-Computer Interaction
+
+Experience
+Web Development Intern, Campus Media Lab - Jun 2025 - Aug 2025
+- Built a React component library used across 4 department websites
+- Worked on the event calendar page and fixed bugs
+- Responsible for updating content and writing documentation
+- Reduced page load time by 35% by lazy-loading images and code-splitting
+
+Teaching Assistant, Intro to Programming - Jan 2025 - May 2025
+- Helped students with Python assignments during office hours
+- Graded weekly labs for a class of 120 students
+
+Projects
+StudySync - real-time study group planner
+- Developed a full-stack web app with React, Node.js and MongoDB
+- Implemented authentication and group chat with WebSockets
+- Deployed with Docker, 300+ students signed up in the first month
+
+Budget Buddy - personal finance tracker
+- Made a mobile-friendly app to track expenses with charts
+- I designed the UI in Figma and ran 5 user interviews
+
+Skills
+Languages: JavaScript, TypeScript, Python, Java, SQL
+Frameworks: React, Node.js, Express
+Tools: Git, Docker, Figma, Jest

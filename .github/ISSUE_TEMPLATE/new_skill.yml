@@ -1,0 +1,25 @@
+name: Add or fix a skill
+description: A skill is missing from the dictionary, or an alias matches the wrong thing
+labels: [skills-dictionary, good first issue]
+body:
+  - type: input
+    id: skill
+    attributes:
+      label: Skill name
+      placeholder: Svelte
+    validations:
+      required: true
+  - type: input
+    id: aliases
+    attributes:
+      label: Aliases or other spellings
+      placeholder: sveltekit, svelte.js
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options: [language, frontend, backend, data, ml, cloud, devops, database, mobile, design, testing, practice, soft]
+  - type: textarea
+    id: example
+    attributes:
+      label: Example job post line that uses it
